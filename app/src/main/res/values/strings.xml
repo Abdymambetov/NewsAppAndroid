@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">NewsInShort</string>
+    <string name="no_news_as_of_now_please_check_is_some_time">No news as of now\nPlease check is some time!</string>
+</resources>
